@@ -1,1 +1,1 @@
-![](file:///C:/Users/Yuli%20Cardona/Documents/Descargas/Diagrama%20de%20Ishikawa%20Freewordtemplates.docx)
+![](![](file:///C:/Users/Yuli%20Cardona/Documents/Descargas/Diagrama%20de%20Ishikawa%20Freewordtemplates.docx))
