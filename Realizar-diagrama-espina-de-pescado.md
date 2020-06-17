@@ -1,1 +1,1 @@
-![](https://ibb.co/vXBscwW)
+<a href="https://ibb.co/vXBscwW"><img src="https://i.ibb.co/phPW10T/diagramaespinadepescado.png" alt="diagramaespinadepescado" border="0"></a>
