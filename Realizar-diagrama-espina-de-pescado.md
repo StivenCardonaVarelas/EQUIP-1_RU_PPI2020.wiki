@@ -1,1 +1,1 @@
-<a href="https://ibb.co/vXBscwW"><img src="https://i.ibb.co/phPW10T/diagramaespinadepescado.png" alt="diagramaespinadepescado" border="0"></a>
+<a href="https://ibb.co/D8r0tKF"><img src="https://i.ibb.co/fnDj20W/image.png" alt="image" border="0"></a>
